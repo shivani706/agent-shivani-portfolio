@@ -57,7 +57,7 @@ export const PROJECTS = [
     tagline: 'Autonomous multi-zone building thermal twin integrated with live weather telemetry.',
     stack: ['FastAPI', 'React', 'WebSockets', 'Open-Meteo API'],
     metrics: '2R2C Thermal Physics • Predictive Valve Throttling',
-    repo: 'https://github.com/shivani706',
+    repo: 'https://github.com/shivani706/SMART_HCAV-ThermaFlow',
     playable: false,
     interactiveType: 'thermal',
     details: [
