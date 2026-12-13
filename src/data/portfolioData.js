@@ -88,7 +88,7 @@ export const PROJECTS = [
     tagline: 'Community-rated geospatial route safety scoring and real-time hazard mapping platform.',
     stack: ['React', 'Vite', 'Tailwind CSS', 'Maps API'],
     metrics: 'Crowd-Sourced Safety Index • Safe-Path Routing',
-    repo: 'https://github.com/shivani706',
+    repo: 'https://github.com/shivani706/Gesture_dino_game',
     playable: false,
     details: [
       'Aggregates community lighting, foot-traffic, and incident reports into dynamic corridor safety scores.',
