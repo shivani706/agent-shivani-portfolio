@@ -26,7 +26,7 @@ export const PROJECTS = [
     tagline: 'Touch-free webcam gesture controller for Chrome Dino using 21-point hand landmarks.',
     stack: ['Python', 'OpenCV', 'MediaPipe', 'PyAutoGUI'],
     metrics: '< 30ms Latency • Zero Hardware Sensors',
-    repo: 'https://github.com/shivani706',
+    repo: 'https://github.com/shivani706/Gesture_dino_game',
     playable: true,
     details: [
       'Captures real-time RGB frames via OpenCV and extracts 21 3D hand landmarks using MediaPipe Hands.',
